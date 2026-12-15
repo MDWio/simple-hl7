@@ -1,6 +1,6 @@
 {
   "name": "@mdwio/simple-hl7",
-  "version": "5.6.0",
+  "version": "6.0.0",
   "description": "simple library for creating and parsing hl7 messages",
   "main": "lib/index.js",
   "types": "./types/index.d.ts",
@@ -27,10 +27,10 @@
   },
   "homepage": "https://github.com/MDWio/simple-hl7#readme",
   "dependencies": {
-    "chokidar": "^5.0.0",
+    "chokidar": "^6.0.1",
     "moment": "^2.31.0"
   },
   "devDependencies": {
-    "mocha": "^12.0.2"
+    "mocha": "^12.0.3"
   }
 }
